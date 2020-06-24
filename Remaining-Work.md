@@ -12,3 +12,4 @@
 * log individual contact attempts
 * add contact attempt type
 * fix date buckets
+* prettify modal
